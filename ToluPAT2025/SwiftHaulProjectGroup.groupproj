@@ -1,0 +1,36 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{B69A70F6-E2EA-4389-A140-39CE5F100413}</ProjectGuid>
+		</PropertyGroup>
+		<ItemGroup>
+			<Projects Include="clsVehicle_p.dproj">
+				<Dependencies/>
+			</Projects>
+		</ItemGroup>
+		<ProjectExtensions>
+			<Borland.Personality>Default.Personality.12</Borland.Personality>
+			<Borland.ProjectType/>
+			<BorlandProject>
+				<Default.Personality/>
+			</BorlandProject>
+		</ProjectExtensions>
+		<Target Name="clsVehicle_p">
+			<MSBuild Projects="clsVehicle_p.dproj"/>
+		</Target>
+		<Target Name="clsVehicle_p:Clean">
+			<MSBuild Targets="Clean" Projects="clsVehicle_p.dproj"/>
+		</Target>
+		<Target Name="clsVehicle_p:Make">
+			<MSBuild Targets="Make" Projects="clsVehicle_p.dproj"/>
+		</Target>
+		<Target Name="Build">
+			<CallTarget Targets="clsVehicle_p"/>
+		</Target>
+		<Target Name="Clean">
+			<CallTarget Targets="clsVehicle_p:Clean"/>
+		</Target>
+		<Target Name="Make">
+			<CallTarget Targets="clsVehicle_p:Make"/>
+		</Target>
+		<Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+	</Project>

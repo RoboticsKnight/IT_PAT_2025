@@ -1,0 +1,83 @@
+unit clsCargo;
+
+interface
+
+type
+  TCargo = class(TObject)
+
+  private
+  fCargoID : string;
+  fUserID : string;
+  fVehicleID : string;
+  fDeliveryStatus : string;
+  fLength : double;
+  fWidth : double;
+  fHeight : double;
+  fDateOfShipment : TDate;
+
+  public
+  constructor Create(sCargoID: string; sUserID: string; sVehicleID: string; sDeliveryStatus: string; dLength: Double; dWidth: Double; dHeight: Double; tDateOfShipment: TDate);
+  function calcSize(dLength: Double; dWidth: Double; dHeight: Double) : double;
+  function getLength : double;
+  function getWidth : double;
+  function getHeight : double;
+  function getDeliveryStatus : string;
+
+  procedure updateDeliveryStatus;
+
+  end;
+
+
+
+
+implementation
+
+{ TCargo }
+
+function TCargo.calcSize(dLength, dWidth, dHeight: Double): double;
+begin
+
+end;
+
+constructor TCargo.Create(sCargoID, sUserID, sVehicleID,
+  sDeliveryStatus: string; dLength, dWidth, dHeight: Double;
+  tDateOfShipment: TDate);
+begin
+
+fCargoID := sCargoID;
+fUserID := sUserID;
+fVehicleID := sVehicleID;
+fDeliveryStatus := sDeliveryStatus;
+fLength := dLength;
+fWidth := dWidth;
+fHeight := dHeight;
+fDateOfShipment := tDateOfShipment;
+
+end;
+
+function TCargo.getDeliveryStatus: string;
+begin
+
+end;
+
+function TCargo.getHeight: double;
+begin
+
+end;
+
+function TCargo.getLength: double;
+begin
+
+end;
+
+function TCargo.getWidth: double;
+begin
+
+end;
+
+procedure TCargo.updateDeliveryStatus;
+begin
+
+end;
+
+end.

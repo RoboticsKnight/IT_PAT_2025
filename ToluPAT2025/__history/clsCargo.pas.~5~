@@ -1,0 +1,28 @@
+unit clsCargo;
+
+interface
+
+type
+  TCargo = class(TObject)
+
+  private
+  fCargoID : string;
+  fUserID : string;
+  fVehicleID : string;
+  fDeliveryStatus : string;
+  fLength : double;
+  fWidth : double;
+  fHeight : double;
+  fDateOfShipment : TDate;
+
+  public
+  constructor Create(sCargoID: string; sUserID: string; sVehicleID: string; sDeliveryStatus: string; dLength: Double; dWidth: Double; dHeight: Double; tDateOfShipment: TDate);
+
+  end;
+
+
+
+
+implementation
+
+end.

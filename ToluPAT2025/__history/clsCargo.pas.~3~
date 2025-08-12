@@ -1,0 +1,20 @@
+unit clsCargo;
+
+interface
+
+type
+  TCargo = class(TObject)
+
+  private
+
+  public
+
+
+  end;
+
+
+
+
+implementation
+
+end.

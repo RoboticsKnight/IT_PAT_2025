@@ -1,0 +1,47 @@
+unit clsLogin;
+
+interface
+
+type
+  TLogin = class(TObject)
+
+  private
+  fUserID : string;
+  fUsername : string;
+  fAge : integer;
+  fUserType : string;
+  fPassword : string;
+  fEmail : string;
+  fDateJoined : TDate;
+  fDeleted : integer;
+
+  public
+  constructor Create(sID: string; sUsername: string; iAge: integer; sUserType: string; sPassword: string; sEmail: string; tDateJoined: TDate; iDeleted: integer);
+
+  function getUserType : string;
+  function getAge : integer;
+
+  end;
+
+
+implementation
+
+{ TLogin }
+
+constructor TLogin.Create(sID, sUsername: string; iAge: integer; sUserType,
+  sPassword, sEmail: string; tDateJoined: TDate; iDeleted: integer);
+begin
+
+//============================================
+
+end;
+
+
+function TLogin.getUserType: string;
+begin
+
+Result := fUserType;
+
+end;
+
+end.

@@ -1,0 +1,9 @@
+unit clsLogin_u;
+
+interface
+
+type TLogin = class(TObject);
+
+implementation
+
+end.

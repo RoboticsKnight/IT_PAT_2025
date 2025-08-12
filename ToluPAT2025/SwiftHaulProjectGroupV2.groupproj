@@ -1,0 +1,36 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{55D65E39-9747-45BE-A867-A17F7E914600}</ProjectGuid>
+		</PropertyGroup>
+		<ItemGroup>
+			<Projects Include="Swifthaul6_p.dproj">
+				<Dependencies/>
+			</Projects>
+		</ItemGroup>
+		<ProjectExtensions>
+			<Borland.Personality>Default.Personality.12</Borland.Personality>
+			<Borland.ProjectType/>
+			<BorlandProject>
+				<Default.Personality/>
+			</BorlandProject>
+		</ProjectExtensions>
+		<Target Name="Swifthaul6_p">
+			<MSBuild Projects="Swifthaul6_p.dproj"/>
+		</Target>
+		<Target Name="Swifthaul6_p:Clean">
+			<MSBuild Targets="Clean" Projects="Swifthaul6_p.dproj"/>
+		</Target>
+		<Target Name="Swifthaul6_p:Make">
+			<MSBuild Targets="Make" Projects="Swifthaul6_p.dproj"/>
+		</Target>
+		<Target Name="Build">
+			<CallTarget Targets="Swifthaul6_p"/>
+		</Target>
+		<Target Name="Clean">
+			<CallTarget Targets="Swifthaul6_p:Clean"/>
+		</Target>
+		<Target Name="Make">
+			<CallTarget Targets="Swifthaul6_p:Make"/>
+		</Target>
+		<Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+	</Project>
