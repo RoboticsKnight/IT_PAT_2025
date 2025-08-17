@@ -1,5 +1,13 @@
-sender_email=toluwanimiomoyeni30@gmail.com
-sender_password=ryoe qizb fvlq zsub
+sender_email=
+sender_password=
 recipient_email=sacvee25@northwoodschool.co.za
 subject=Action Required: One-Time Verification Code.
-body=Hi D0omYou're receiving this email because a request was made for a one-time code that can be used for verification.Please enter the following code for account verification: 157307Sincerely,SwiftHaul
+body=Hi D0om
+
+You're receiving this email because a request was made for a one-time code that can be used for verification.
+
+Please enter the following code for account verification: 157307
+
+Sincerely,
+SwiftHaul
+
